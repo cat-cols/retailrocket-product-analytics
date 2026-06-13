@@ -1,0 +1,6 @@
+latency_bucket,purchasers
+1: <1 hour,5477
+2: 1-24 hours,3471
+3: 1-7 days,971
+4: 1-4 weeks,698
+5: 4+ weeks,493
