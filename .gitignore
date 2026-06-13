@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data + built warehouse (downloaded via src/download_data.py; too large to track)
+data/raw/*.csv
+data/*.duckdb
+
+# OS
+.DS_Store
